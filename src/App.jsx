@@ -15,11 +15,15 @@ export default function Portfolio() {
         </h1>
 
         <div className="space-x-6 text-sm hidden md:block">
-          <a href="#about">About</a>
-          <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
-          <a href="#experience">Experience</a>
-          <a href="#contact">Contact</a>
+          {["about", "skills", "projects", "experience", "contact"].map((item) => (
+            <a
+              key={item}
+              href={`#${item}`}
+              className="relative hover:text-blue-400 transition duration-300 after:content-[''] after:absolute after:left-0 after:-bottom-1 after:w-0 after:h-[2px] after:bg-blue-400 after:transition-all after:duration-300 hover:after:w-full"
+            >
+              {item.charAt(0).toUpperCase() + item.slice(1)}
+            </a>
+          ))}
         </div>
 
       </nav>
@@ -173,16 +177,25 @@ export default function Portfolio() {
               title: "Video Splitter",
               description:
                 "Built a video processing tool using FFmpeg that splits large videos into smaller clips with fast and efficient performance.",
+              github: "https://github.com/ritikbhardwaj332-ops/Video-Splitter",
             },
             {
-              title: "E-commerce Website",
+              title: "Real-Time Tracker",
               description:
-                "Developed a full-stack MERN e-commerce app with authentication, product management, cart system, and order handling.",
+                "Developed a real-time tracking application with Node.js, Express and Socket.io for instant location updates, featuring interactive map visualization using Leaflet and dynamic front-end rendering with EJS.",
+              github: "https://github.com/ritikbhardwaj332-ops/Real-Time-Location-Tracker",
             },
             {
               title: "Chat App",
               description:
                 "Created a real-time chat application using Socket.io with instant messaging and live user interactions.",
+              github: "https://github.com/ritikbhardwaj332-ops/Basic-Chat-App",
+            },
+            {
+              title: "Task-Manager",
+              description:
+                "Designed a RESTful Task Manager API using Node.js and Express, supporting full CRUD operations for scalable and efficient task handling.",
+              github: "https://github.com/ritikbhardwaj332-ops/Task-Manager-Api",
             },
           ].map((project, i) => (
             <motion.div
@@ -191,7 +204,19 @@ export default function Portfolio() {
               className="bg-gray-800 p-6 rounded-2xl shadow-lg"
             >
               <h4 className="font-bold mb-2">{project.title}</h4>
-              <p className="text-gray-400 text-sm">{project.description}</p>
+              <p className="text-gray-400 text-sm mb-4">
+                {project.description}
+              </p>
+
+              {/* GitHub Link */}
+              <a
+                href={project.github}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-blue-400 text-sm hover:underline"
+              >
+                View on GitHub →
+              </a>
             </motion.div>
           ))}
         </div>
