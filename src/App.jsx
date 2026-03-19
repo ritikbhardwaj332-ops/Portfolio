@@ -8,7 +8,12 @@ export default function Portfolio() {
     <div className="bg-gray-950 text-white min-h-screen font-sans">
 
       <nav className="flex justify-between items-center px-6 py-4 border-b border-gray-800 sticky top-0 bg-gray-950 z-50">
-        <h1 className="text-xl font-bold">Ritik Bhardwaj</h1>
+
+
+        <h1 className="text-xl font-bold cursor-pointer">
+          <a href="#home">Ritik Bhardwaj</a>
+        </h1>
+
         <div className="space-x-6 text-sm hidden md:block">
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
@@ -16,10 +21,10 @@ export default function Portfolio() {
           <a href="#experience">Experience</a>
           <a href="#contact">Contact</a>
         </div>
+
       </nav>
 
-
-      <section className="flex flex-col md:flex-row items-center justify-between py-20 max-w-7xl mx-auto px-6">
+      <section id="home" className="flex flex-col md:flex-row items-center justify-between py-20 max-w-7xl mx-auto px-6">
 
 
         <div className="md:w-1/2 text-left">
