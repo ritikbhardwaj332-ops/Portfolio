@@ -95,7 +95,7 @@ export default function Portfolio() {
           <img
             src="/coding.png"
             alt="coding setup"
-            className="w-full max-w-md rounded-2xl shadow-lg"
+            className="w-full max-w-md rounded-2xl shadow-lg,w-72 h-72 object-cover rounded-full shadow-[0_0_50px_rgba(255,250,240,0.7)]"
           />
         </motion.div>
 
