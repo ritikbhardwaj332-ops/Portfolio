@@ -75,6 +75,13 @@ export default function Portfolio() {
             <a href="https://www.linkedin.com/in/ritik-bhardwaj-803083398/" target="_blank">
               <FaLinkedin size={24} className="hover:text-blue-400 transition" />
             </a>
+            <a
+              href="/resume.pdf"
+              download
+              className="px-5 py-2 bg-blue-500 hover:bg-blue-600 text-white rounded-lg text-sm font-medium transition shadow-md"
+            >
+              Download Resume
+            </a>
           </div>
         </div>
 
